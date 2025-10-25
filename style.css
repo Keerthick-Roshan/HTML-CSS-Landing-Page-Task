@@ -1,0 +1,821 @@
+* {
+    font-family: "Poppins", sans-serif;
+    user-select: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0px;
+}
+
+.heroSection {
+    height: fit-content;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: #FEFCFB;
+}
+
+.heroSection .container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.heroSection .container>div {
+    width: 65%;
+}
+
+.heroSection .container .navSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.heroSection .container .navSection .logo img {
+    width: 130px;
+    height: 24px;
+}
+
+.heroSection .container .navSection nav ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px;
+}
+
+.heroSection .container .navSection nav ul li {
+    list-style: none;
+    margin: 0 10px;
+}
+
+.heroSection .container .navSection nav ul li a {
+    text-decoration: none;
+    color: black;
+}
+
+.heroSection .container .navSection .buttonSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.heroSection .container .navSection .buttonSection button {
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+.heroSection .container .navSection .buttonSection .loginButton {
+    background: none;
+    color: #fd8d3a;
+    margin-right: 56px;
+}
+
+.heroSection .container .navSection .buttonSection .signupButton {
+    background-color: #fa7436;
+    color: #ffffff;
+    border-radius: 5px;
+    padding: 13px 50px;
+}
+
+.heroSection .container .navSection .buttonSection .signupButton:hover {
+    background-color: #fd8d3a;
+}
+
+.heroSection .container .content-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 56px;
+}
+
+.heroSection .container .content-section .leftSection {
+    width: 45%;
+
+}
+
+.heroSection .container .content-section .leftSection .upperSection h1 {
+    font-family: "Volkhov", sans-serif;
+    font-size: 60px;
+    margin: 0px;
+    font-weight: 700;
+    margin-bottom: 32px;
+}
+
+.heroSection .container .content-section .leftSection .upperSection h1 span {
+    font-family: "Volkhov", sans-serif;
+    color: #fa7436;
+}
+
+.heroSection .container .content-section .leftSection .midSection p {
+    font-size: 20px;
+    margin: 0px;
+    font-weight: 400;
+    color: #666666;
+    margin-bottom: 64px;
+}
+
+.heroSection .container .content-section .leftSection .lowerSection {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.heroSection .container .content-section .leftSection .lowerSection button {
+    background-color: #fff;
+    color: #fa7436;
+    border: 1px solid #fa7436;
+    border-radius: 5px;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.heroSection .container .content-section .leftSection .lowerSection button:hover {
+    background-color: #fa7436;
+    color: #ffffff;
+}
+
+.heroSection .container .content-section .rightSection {
+    width: 55%;
+}
+
+.heroSection .container .content-section .rightSection img {
+    height: 585px;
+}
+
+.heroSection .container .search_bar {
+    display: flex;
+    background-color: #ffffff;
+    justify-content: center;
+    width: 50%;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 10px;
+    margin-bottom: 120px;
+}
+
+.heroSection .container .search_bar>div {
+    display: flex;
+    width: 100%;
+    margin: 24px 32px;
+    justify-content: space-between;
+}
+
+.heroSection .container .search_bar>div .location {
+    width: 25%;
+
+}
+
+.heroSection .container .search_bar>div .location .first {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.heroSection .container .search_bar>div .location .text h5 {
+    font-weight: 300;
+    color: #666666;
+
+}
+
+.heroSection .container .search_bar>div .explore_tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.heroSection .container .search_bar>div .explore_tag button {
+    color: #fff;
+    padding: 14px 28px;
+    border-radius: 5px;
+    background-color: #fa7436;
+    border: none;
+}
+
+.things_your_need {
+    background-image: url('BG.png');
+    height: fit-content;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 120px 0px;
+}
+
+.things_your_need .container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.things_your_need .container>div .heading_one {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.things_your_need .container>div .heading_one h1 {
+    font-family: "Volkhov", sans-serif;
+    font-size: 48px;
+    margin-bottom: 24px;
+
+}
+
+.things_your_need .container>div .heading_one h1 span {
+    color: #fa7436;
+    font-family: "Volkhov", sans-serif;
+}
+
+.things_your_need .container>div .second_content {
+    text-align: center;
+    color: #666666;
+    font-weight: 400;
+    margin-bottom: 64px;
+}
+
+.things_your_need .container .content>div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.things_your_need .container .content>div .signup_session {
+    background-color: white;
+    margin-right: 30px;
+    padding: 40px;
+    border-radius: 8px;
+
+}
+
+.things_your_need .container .content>div .money_session {
+    background-color: white;
+    margin-right: 30px;
+    padding: 40px;
+    border-radius: 8px;
+}
+
+.things_your_need .container .content>div .location_session {
+    background-color: white;
+    margin-right: 30px;
+    padding: 40px;
+    border-radius: 8px;
+
+}
+
+.things_your_need .container .content>div .signup_session h4 {
+    font-weight: 300;
+    color: #666666;
+}
+
+.things_your_need .container .content>div .money_session h4 {
+    font-weight: 300;
+    color: #666666;
+}
+
+.things_your_need .container .content>div .location_session h4 {
+    font-weight: 300;
+    color: #666666;
+}
+
+.things_your_need .container .content>div .signup_session img {
+    margin-bottom: 48px;
+}
+
+.things_your_need .container .content>div .money_session img {
+    margin-bottom: 48px;
+}
+
+.things_your_need .container .content>div .location_session img {
+    margin-bottom: 48px;
+}
+
+.things_your_need .container .content>div .signup_session h2 {
+    margin-bottom: 16px;
+}
+
+.things_your_need .container .content>div .money_session h2 {
+    margin-bottom: 16px;
+}
+
+.things_your_need .container .content>div .location_session h2 {
+    margin-bottom: 16px;
+}
+
+.Exclusive-deals {
+    background-image: url(Exclusive\ deals.png);
+    height: fit-content;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 120px 0px;
+}
+
+.Exclusive-deals .container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Exclusive-deals .container .card_section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 28px;
+}
+
+.Exclusive-deals .container>div .heading_one {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Exclusive-deals .container>div .heading_one h1 {
+    font-family: "Volkhov", sans-serif;
+    font-size: 48px;
+    margin-bottom: 24px;
+
+}
+
+.Exclusive-deals .container>div .heading_one h1 span {
+    color: #fa7436;
+    font-family: "Volkhov", sans-serif;
+}
+
+.Exclusive-deals .container>div .second_content {
+    text-align: center;
+    color: #666666;
+    font-weight: 400;
+    margin-bottom: 64px;
+
+}
+
+.Exclusive-deals .container .card {
+    background-color: #fff;
+    border-radius: 8px;
+    margin-bottom: 48px;
+}
+
+
+
+.Exclusive-deals .container .card .card-content {
+    padding: 32px 16px;
+}
+
+.Exclusive-deals .container .card .card-content>div {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.Exclusive-deals .container .card .card-content .upper-content {
+    margin-bottom: 18px;
+}
+
+.Exclusive-deals .container .card .card-content .upper-content .rating {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    color: #666666;
+}
+
+.Exclusive-deals .container .card .card-content .lower-content .country {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #666666;
+    gap: 5px;
+}
+
+.Exclusive-deals .container .card .card-content .lower-content .price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.Exclusive-deals .container .card .card-content .lower-content .price .actual-price {
+    text-decoration: line-through;
+    color: #666666;
+}
+
+.Exclusive-deals .container .card .card-content .lower-content .price .discounts-price {
+    color: #fa7436;
+    padding: 2px 5px;
+    background-color: #FFE7DB;
+}
+
+.Exclusive-deals .container .botton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+}
+
+.Vacation_plan .container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Vacation_plan .container .card_section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 28px;
+}
+
+.Vacation_plan .container>div .heading_one {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Vacation_plan .container>div .heading_one h1 {
+    font-family: "Volkhov", sans-serif;
+    font-size: 48px;
+    margin-bottom: 24px;
+
+}
+
+.Vacation_plan .container>div .heading_one h1 span {
+    color: #fa7436;
+    font-family: "Volkhov", sans-serif;
+}
+
+.Vacation_plan .container>div .second_content {
+    text-align: center;
+    color: #666666;
+    font-weight: 400;
+    margin-bottom: 64px;
+
+}
+
+.Vacation_plan .container .botton {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 24px;
+    width: 60%;
+
+}
+
+
+.Vacation_plan .container .card {
+    background-color: #fff;
+    border-radius: 8px;
+    margin-bottom: 48px;
+}
+
+.Vacation_plan .container .card .card-image img {
+    border-radius: 16px;
+}
+
+
+
+
+.Vacation_plan .container .card .card-content {
+    padding: 32px 16px;
+}
+
+.Vacation_plan .container .card .card-content>div {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.Vacation_plan .container .card .card-content .upper-content {
+    margin-bottom: 16px;
+}
+
+.Vacation_plan .container .card .card-content .lower-content .rating {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    color: #666666;
+}
+
+.Vacation_plan .container .card .card-content .lower-content .days {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #666666;
+    gap: 5px;
+}
+
+.Vacation_plan .container .card .card-content .lower-content .price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+
+.People_about_us {
+    background-image: url(people\ about\ us.png);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 154px;
+
+}
+
+.People_about_us .header .first h1 {
+    font-size: 48px;
+    font-weight: 700;
+    font-family: "Volkhov", sans-serif;
+}
+
+.People_about_us .header .first h1 span {
+    display: block;
+    color: #fd8d3a;
+    font-family: inherit;
+
+}
+
+.People_about_us .header .second h3 span {
+    display: block;
+}
+
+.People_about_us .header .second h3 {
+    color: #666666;
+    margin-top: 24px;
+    margin-bottom: 32px;
+    font-weight: 400;
+}
+
+.People_about_us .header .botton {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.Blog .container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 120px;
+}
+
+.Blog .container .card_section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 28px;
+}
+
+.Blog .container>div .heading_one {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Blog .container>div .heading_one h1 {
+    font-family: "Volkhov", sans-serif;
+    font-size: 48px;
+    margin-bottom: 24px;
+
+}
+
+.Blog .container>div .heading_one h1 span {
+    color: #fa7436;
+    font-family: "Volkhov", sans-serif;
+}
+
+
+
+
+.Blog .container .card {
+    width: 270px;
+    background-color: #fff;
+    border-radius: 8px;
+    margin-bottom: 48px;
+
+}
+
+.Blog .container .card .card-image img {
+    width: 270px;
+    height: 270px;
+    border-radius: 16px;
+}
+
+
+
+
+.Blog .container .card .card-content {
+    padding: 32px 16px;
+}
+
+.Blog .container .card .card-content>div {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.Blog .container .card .card-content .upper-content {
+    display: flex;
+    text-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.Blog .container .card .card-content .upper-content .Content_Text h3 {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.Blog .container .card .card-content .lower-content .Content_Date {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    color: #666666;
+}
+
+.Blog .container .card .card-content .lower-content .days {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #666666;
+    gap: 5px;
+}
+
+.Blog .container .card .card-content .lower-content .price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.Footet_Section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* padding: 0 0 0 px  */
+}
+
+.Footet_Section .container {
+    width: 65%;
+}
+
+
+.Footet_Section .container .Top_Section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(Footer_image.png);
+    background-color: #fd8d3a;
+    width: 100%;
+    height: 407px;
+    border-radius: 16px;
+    flex-direction: column;
+    position: relative;
+    background-repeat: no-repeat;
+
+}
+
+.Footet_Section .container .Top_Section .text h1 {
+    font-style: bold;
+    font-size: 48px;
+    color: #ffffff;
+    width: 700px;
+    text-align: center;
+}
+
+.Footet_Section .container .Top_Section .input_button button {
+    width: 132px;
+    height: 50px;
+    background-color: #fa7436;
+    border-style: none;
+    border-radius: 8px;
+    position: absolute;
+    right: 265px;
+    top: 250px;
+}
+
+.Footet_Section .container .Top_Section .input_button button div {
+    color: #ffffff;
+}
+
+.Footet_Section .container .Top_Section input {
+    width: 680px;
+    height: 60px;
+    border-style: none;
+    border-radius: 8px;
+}
+
+.Footet_Section .container .Top_Section input::placeholder {
+    padding-left: 10px;
+    font-size: 16px;
+    color: #666666;
+}
+
+
+.Footet_Section .container .bottom_Section {
+    justify-content: space-between;
+
+    display: flex;
+
+
+
+
+}
+
+.Footet_Section .container .bottom_Section .Left_side_Content .logo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+
+}
+
+.Footet_Section .container .bottom_Section .Left_side_Content .logo p {
+    display: block;
+    font-family: "Volkhov, sans-serif";
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.Footet_Section .container .bottom_Section .Left_side_Content .text p {
+    color: #666666;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 24px;
+}
+
+.Footet_Section .container .bottom_Section .Left_side_Content {
+    margin-top: 120px;
+    height: 175px;
+    width: 255px;
+
+}
+
+.Footet_Section .container .bottom_Section .Left_side_Content .icon {
+    display: flex;
+    margin-top: 16px;
+}
+
+
+.Footet_Section .container .bottom_Section .Left_side_Content .icon img {
+    width: 40px;
+    height: 40px;
+}
+
+
+.Footet_Section .container .Right_Side_Content {
+    display: flex;
+    margin-top: 120px;
+
+}
+
+.Footet_Section .container .Right_Side_Content ul {
+    list-style-type: none;
+    padding: 0px;
+    margin-bottom: 0px;
+
+}
+
+.Footet_Section .container .Right_Side_Content ul li {
+    margin-bottom: 16px;
+    color: #666666;
+}
+
+.Footet_Section .container .Right_Side_Content .about_us {
+    margin-right: 130px;
+}
+
+.Footet_Section .container .Right_Side_Content .about_us .bold {
+    font-size: 18px;
+    margin-bottom: 32px;
+    font-weight: 600;
+
+}
+
+.Footet_Section .container .copyright{
+    display: flex;
+    justify-content: space-between;
+    color: #666666;
+    margin: 40px 0;
+}
